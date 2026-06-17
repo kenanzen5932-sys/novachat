@@ -13,7 +13,6 @@ export function Contact() {
 
   return (
     <section id="contact" className="relative py-24 sm:py-32">
-      <div className="absolute inset-0 -z-10 [background:radial-gradient(ellipse_60%_50%_at_50%_100%,color-mix(in_oklch,var(--nova-blue)_25%,transparent),transparent_60%)]" />
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader eyebrow={t("contact.eyebrow")} title={t("contact.title")} subtitle={t("contact.subtitle")} />
 

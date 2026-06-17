@@ -18,7 +18,6 @@ export function Games() {
 
   return (
     <section id="games" className="relative py-24 sm:py-32">
-      <div className="absolute inset-0 -z-10 [background:radial-gradient(ellipse_60%_50%_at_50%_0%,color-mix(in_oklch,var(--nova-purple)_22%,transparent),transparent_60%)]" />
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader eyebrow={t("games.eyebrow")} title={t("games.title")} subtitle={t("games.subtitle")} />
 
