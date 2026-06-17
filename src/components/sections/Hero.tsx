@@ -7,9 +7,8 @@ export function Hero() {
   const { t } = useI18n();
   return (
     <section id="top" className="relative isolate overflow-hidden pt-32 pb-20 sm:pt-40 sm:pb-28">
-      <div className="hero-glow absolute inset-0 -z-10" aria-hidden />
-      <div className="grid-bg absolute inset-0 -z-10" aria-hidden />
       <Particles />
+
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
