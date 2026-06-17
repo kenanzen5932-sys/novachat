@@ -25,17 +25,10 @@ export function Nav() {
   }, []);
 
   return (
-    <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
-        scrolled ? "py-2" : "py-4"
-      }`}
-    >
+    <header className="fixed inset-x-0 top-0 z-50 py-3">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
-        <div
-          className={`relative flex w-full items-center justify-between gap-4 rounded-full px-4 py-2.5 transition-all duration-500 ${
-            scrolled ? "glass-strong" : "bg-transparent"
-          }`}
-        >
+        <div className="relative flex w-full items-center justify-between gap-4 rounded-full glass-strong px-4 py-2.5">
+
           <Logo className="absolute left-[47%] -translate-x-1/2 md:static md:translate-x-0" />
           <nav className="hidden items-center gap-1 md:flex" aria-label="Primary">
             {links.map((l) => (
