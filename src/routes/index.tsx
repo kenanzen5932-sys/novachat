@@ -37,11 +37,11 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <I18nProvider>
-      <div className="dark relative min-h-screen bg-background text-foreground">
-        <div className="hero-glow pointer-events-none fixed inset-0 -z-10" aria-hidden />
-        <div className="grid-bg pointer-events-none fixed inset-0 -z-10 opacity-60" aria-hidden />
+      <div className="dark relative isolate min-h-screen overflow-x-hidden bg-background text-foreground">
+        <div className="hero-glow pointer-events-none fixed inset-0 z-0" aria-hidden />
+        <div className="grid-bg pointer-events-none fixed inset-0 z-0 opacity-60" aria-hidden />
         <Nav />
-        <main>
+        <main className="relative z-10">
           <Hero />
           <Apps />
           <Games />
@@ -49,7 +49,9 @@ function Index() {
           <About />
           <Contact />
         </main>
-        <Footer />
+        <div className="relative z-10">
+          <Footer />
+        </div>
       </div>
     </I18nProvider>
   );
