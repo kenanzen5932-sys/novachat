@@ -38,6 +38,8 @@ function Index() {
   return (
     <I18nProvider>
       <div className="dark relative min-h-screen bg-background text-foreground">
+        <div className="hero-glow pointer-events-none fixed inset-0 -z-10" aria-hidden />
+        <div className="grid-bg pointer-events-none fixed inset-0 -z-10 opacity-60" aria-hidden />
         <Nav />
         <main>
           <Hero />
