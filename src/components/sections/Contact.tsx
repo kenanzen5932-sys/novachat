@@ -2,7 +2,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { Mail, MapPin, Clock, MessageCircle, Send, Check } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
-import { SectionHeader } from "./Apps";
+import { SectionHeader } from "./SectionHeader";
 
 const WHATSAPP = "https://wa.me/905555555555";
 const EMAIL = "hello@novaplus.studio";
@@ -94,18 +94,6 @@ export function Contact() {
           </motion.form>
         </div>
       </div>
-
-      {/* Floating WhatsApp button */}
-      <a
-        href={WHATSAPP}
-        target="_blank"
-        rel="noreferrer noopener"
-        aria-label="WhatsApp"
-        className="fixed bottom-5 right-5 z-40 inline-flex h-14 w-14 items-center justify-center rounded-full bg-brand-gradient shadow-glow sm:bottom-7 sm:right-7"
-      >
-        <span className="absolute inset-0 rounded-full bg-brand-gradient opacity-60 animate-pulse-glow" />
-        <MessageCircle className="relative h-6 w-6 text-white" />
-      </a>
     </section>
   );
 }

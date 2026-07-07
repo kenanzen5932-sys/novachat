@@ -94,7 +94,6 @@
     color: var(--color-foreground);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
   }
   h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.02em; }
   ::selection { background: color-mix(in oklch, var(--nova-blue) 50%, transparent); color: white; }
@@ -159,3 +158,17 @@
 
 .animate-float-slow { animation: float-slow 9s ease-in-out infinite; }
 .animate-pulse-glow { animation: pulse-glow 3s ease-in-out infinite; }
+
+/* Scroll background — mobile only; desktop stays transparent */
+@media (max-width: 767px) {
+  .nav-scrolled {
+    background: var(--background);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5);
+  }
+}
+
+.lightbox-overlay {
+  z-index: 1000000;
+}
+

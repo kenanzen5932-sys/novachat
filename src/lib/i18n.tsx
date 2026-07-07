@@ -13,8 +13,8 @@ const en: Dict = {
   "nav.cta": "Get in touch",
 
   "hero.eyebrow": "NOVA PLUS — Software Studio",
-  "hero.title.line1": "Building the Future of",
-  "hero.title.line2": "Digital Experiences",
+  "hero.title.line1": "Nova Plus",
+  "hero.title.line2": "Voice Group Chat",
   "hero.subtitle":
     "We design and engineer high-performance mobile applications, voice communication systems, and modern digital products for the next generation.",
   "hero.cta.primary": "Explore our work",
@@ -23,9 +23,11 @@ const en: Dict = {
   "hero.badge.uptime": "Voice uptime",
 
   "apps.eyebrow": "Featured products",
-  "apps.title": "Voice. Community. Real-time.",
+  "apps.title.line1": "Voice Group Chat",
+  "apps.title.line2": "Applications",
   "apps.subtitle": "Three flagship apps powering live audio communities around the world.",
-  "apps.cta": "Contact via WhatsApp",
+  "apps.cta": "WhatsApp",
+  "apps.googlePlay": "Get it on Google Play",
   "apps.prev": "Previous app",
   "apps.next": "Next app",
 
@@ -33,6 +35,7 @@ const en: Dict = {
   "app.zabu.type": "Voice Group Chat Application",
   "app.zabu.desc":
     "Real-time voice communities with seamless communication, modern rooms, and a high-quality audio experience.",
+  "app.zabu.demo": "Contact us for a demo",
 
   "app.loca.name": "LOCA CHAT",
   "app.loca.type": "Social Voice Chat Platform",
@@ -42,10 +45,10 @@ const en: Dict = {
   "app.niva.type": "Next-generation Voice Community App",
   "app.niva.desc": "Next-generation social communication designed for modern digital communities.",
 
-  "games.eyebrow": "Casino game projects",
-  "games.title": "Premium gaming, crafted in-house",
+  "games.eyebrow": "Chance game projects",
+  "games.title": "Chance games for group chat",
   "games.subtitle":
-    "Original slot experiences with cinematic art direction, smooth animation and rewarding feedback loops.",
+    "Explore our chance games that can be integrated into your voice group chat applications",
   "games.cta": "Contact via WhatsApp",
 
   "game.greedy.name": "GREEDY PINK",
@@ -102,6 +105,9 @@ const en: Dict = {
   "footer.rights": "All rights reserved.",
   "footer.privacy": "Privacy",
   "footer.terms": "Terms",
+
+  "detail.back": "Back to home",
+  "detail.view": "View details",
 };
 
 const tr: Dict = {
@@ -113,8 +119,8 @@ const tr: Dict = {
   "nav.cta": "İletişime geç",
 
   "hero.eyebrow": "NOVA PLUS — Yazılım Stüdyosu",
-  "hero.title.line1": "Dijital Deneyimlerin",
-  "hero.title.line2": "Geleceğini İnşa Ediyoruz",
+  "hero.title.line1": "Nova Plus",
+  "hero.title.line2": "Sesli Grup Sohbeti",
   "hero.subtitle":
     "Yüksek performanslı mobil uygulamalar, sesli iletişim sistemleri ve yeni nesil dijital ürünler tasarlayıp geliştiriyoruz.",
   "hero.cta.primary": "Çalışmalarımızı keşfet",
@@ -123,9 +129,11 @@ const tr: Dict = {
   "hero.badge.uptime": "Ses çalışma süresi",
 
   "apps.eyebrow": "Öne çıkan ürünler",
-  "apps.title": "Ses. Topluluk. Gerçek zamanlı.",
+  "apps.title.line1": "Sesli Grup Sohbeti",
+  "apps.title.line2": "Uygulamalarımız",
   "apps.subtitle": "Dünya çapında canlı ses topluluklarını güçlendiren üç amiral uygulama.",
-  "apps.cta": "WhatsApp ile iletişime geç",
+  "apps.cta": "WhatsApp",
+  "apps.googlePlay": "Google Play'den İndir",
   "apps.prev": "Önceki uygulama",
   "apps.next": "Sonraki uygulama",
 
@@ -133,6 +141,7 @@ const tr: Dict = {
   "app.zabu.type": "Sesli Grup Sohbet Uygulaması",
   "app.zabu.desc":
     "Kesintisiz iletişim, modern odalar ve yüksek kaliteli ses deneyimiyle gerçek zamanlı sesli topluluklar.",
+  "app.zabu.demo": "Demo için iletişime geçiniz",
 
   "app.loca.name": "LOCA CHAT",
   "app.loca.type": "Sosyal Sesli Sohbet Platformu",
@@ -142,10 +151,10 @@ const tr: Dict = {
   "app.niva.type": "Yeni Nesil Sesli Topluluk Uygulaması",
   "app.niva.desc": "Modern dijital topluluklar için tasarlanmış yeni nesil sosyal iletişim.",
 
-  "games.eyebrow": "Casino oyun projeleri",
-  "games.title": "Stüdyo içinde üretilen premium oyunlar",
+  "games.eyebrow": "Şans Oyun Projeleri",
+  "games.title": "Grup sohbeti için üretilen şans oyunları",
   "games.subtitle":
-    "Sinematik sanat yönetimi, akıcı animasyonlar ve tatmin edici ödül döngüleriyle özgün slot deneyimleri.",
+    "Sesli grup sohbeti uygulamalarınıza entegre edilecek şans oyunlarımızı da inceleyebilirsiniz",
   "games.cta": "WhatsApp ile iletişime geç",
 
   "game.greedy.name": "GREEDY PINK",
@@ -202,6 +211,9 @@ const tr: Dict = {
   "footer.rights": "Tüm hakları saklıdır.",
   "footer.privacy": "Gizlilik",
   "footer.terms": "Şartlar",
+
+  "detail.back": "Ana sayfaya dön",
+  "detail.view": "Detayları gör",
 };
 
 const dicts: Record<Lang, Dict> = { en, tr };

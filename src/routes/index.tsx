@@ -1,5 +1,4 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { I18nProvider } from "@/lib/i18n";
 import { Nav } from "@/components/site/Nav";
 import { Hero } from "@/components/sections/Hero";
 import { Apps } from "@/components/sections/Apps";
@@ -36,23 +35,19 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <I18nProvider>
-      <div className="dark relative isolate min-h-screen overflow-x-hidden bg-background text-foreground">
-        <div className="hero-glow pointer-events-none fixed inset-0 z-0" aria-hidden />
-        <div className="grid-bg pointer-events-none fixed inset-0 z-0 opacity-60" aria-hidden />
-        <Nav />
-        <main className="relative z-10">
-          <Hero />
-          <Apps />
-          <Games />
-          <Gallery />
-          <About />
-          <Contact />
-        </main>
-        <div className="relative z-10">
-          <Footer />
-        </div>
-      </div>
-    </I18nProvider>
+    <div className="dark bg-background text-foreground">
+      <div className="hero-glow pointer-events-none fixed inset-0 z-0" aria-hidden />
+      <div className="grid-bg pointer-events-none fixed inset-0 z-0 opacity-60" aria-hidden />
+      <Nav />
+      <main>
+        <Hero />
+        <Apps />
+        <Games />
+        <Gallery />
+        <About />
+        <Contact />
+      </main>
+      <Footer />
+    </div>
   );
 }

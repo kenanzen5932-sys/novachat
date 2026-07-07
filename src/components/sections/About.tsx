@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
 import { Rocket, Cpu, Workflow, Lightbulb } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
-import { SectionHeader } from "./Apps";
+import { SectionHeader } from "./SectionHeader";
 
 function useCount(target: number, run: boolean, duration = 1600) {
   const [v, setV] = useState(0);

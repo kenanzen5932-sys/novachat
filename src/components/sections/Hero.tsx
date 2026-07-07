@@ -6,9 +6,8 @@ import { useI18n } from "@/lib/i18n";
 export function Hero() {
   const { t } = useI18n();
   return (
-    <section id="top" className="relative isolate overflow-hidden pt-32 pb-20 sm:pt-40 sm:pb-28">
+    <section id="top" className="relative isolate overflow-hidden pb-10 pt-8 sm:pb-12 sm:pt-12">
       <Particles />
-
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
@@ -17,21 +16,21 @@ export function Hero() {
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           className="mx-auto max-w-4xl text-center"
         >
-          <span className="glass inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-medium text-muted-foreground">
+          <span className="glass -mt-4 inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-medium text-muted-foreground sm:-mt-6">
             <Sparkles className="h-3.5 w-3.5 text-[color:var(--nova-cyan)]" />
             {t("hero.eyebrow")}
           </span>
 
-          <h1 className="mt-6 font-display text-4xl font-black leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
-            <span className="block">{t("hero.title.line1")}</span>
-            <span className="text-gradient block">{t("hero.title.line2")}</span>
+          <h1 className="mt-3 flex flex-row flex-wrap items-baseline justify-center gap-x-3 gap-y-1 font-display text-3xl font-black leading-tight tracking-tight sm:mt-4 sm:gap-x-4 sm:text-5xl lg:text-6xl">
+            <span>{t("hero.title.line1")}</span>
+            <span className="text-gradient">{t("hero.title.line2")}</span>
           </h1>
 
-          <p className="mx-auto mt-6 max-w-2xl text-base text-muted-foreground sm:text-lg">
+          <p className="mx-auto mt-2 max-w-2xl text-base text-muted-foreground sm:text-lg">
             {t("hero.subtitle")}
           </p>
 
-          <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
+          <div className="mt-4 flex flex-wrap items-center justify-center gap-3">
             <a
               href="#apps"
               className="group inline-flex items-center gap-2 rounded-full bg-brand-gradient px-6 py-3 text-sm font-semibold text-white shadow-glow transition-transform hover:scale-[1.03]"
@@ -47,7 +46,7 @@ export function Hero() {
             </a>
           </div>
 
-          <div className="mx-auto mt-12 grid max-w-md grid-cols-2 gap-3 text-left">
+          <div className="mx-auto mt-4 grid max-w-md grid-cols-2 gap-2 text-left sm:gap-3">
             <Badge value="6+" label={t("hero.badge.products")} />
             <Badge value="99.9%" label={t("hero.badge.uptime")} />
           </div>
@@ -59,7 +58,7 @@ export function Hero() {
 
 function Badge({ value, label }: { value: string; label: string }) {
   return (
-    <div className="glass rounded-2xl px-4 py-3">
+    <div className="glass rounded-2xl px-3 py-2.5 sm:px-4 sm:py-3">
       <div className="font-display text-2xl font-bold text-white">{value}</div>
       <div className="text-xs text-muted-foreground">{label}</div>
     </div>

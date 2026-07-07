@@ -1,15 +1,16 @@
-import { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
+import { Link } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
 import { Logo } from "./Logo";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { useI18n } from "@/lib/i18n";
 
 const links = [
-  { href: "#apps", key: "nav.apps" },
-  { href: "#games", key: "nav.games" },
-  { href: "#gallery", key: "nav.gallery" },
-  { href: "#about", key: "nav.about" },
-  { href: "#contact", key: "nav.contact" },
+  { hash: "apps", key: "nav.apps" },
+  { hash: "games", key: "nav.games" },
+  { hash: "gallery", key: "nav.gallery" },
+  { hash: "about", key: "nav.about" },
+  { hash: "contact", key: "nav.contact" },
 ] as const;
 
 export function Nav() {
@@ -18,40 +19,52 @@ export function Nav() {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 10);
-    window.addEventListener("scroll", onScroll);
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   return (
-    <header className={`fixed inset-x-0 top-0 z-50 py-3 transition-all duration-300 ${scrolled ? "bg-background/80 backdrop-blur-xl" : "bg-transparent"} md:translate-y-0`}>
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
-        <div className="relative flex w-full items-center justify-between gap-4 rounded-full bg-transparent px-4 py-2.5">
+    <header
+      className={`sticky top-0 z-[99999] w-full py-3 transition-all duration-300 ${
+        scrolled ? "nav-scrolled" : "bg-transparent"
+      }`}
+    >
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="relative grid grid-cols-[1fr_auto_1fr] items-center gap-4 px-4 py-2.5">
+          <Logo className="absolute left-[47%] -translate-x-1/2 md:static md:col-start-1 md:translate-x-0 md:justify-self-start" />
 
-          <Logo className="absolute left-[47%] -translate-x-1/2 md:static md:translate-x-0" />
-          <nav className="hidden items-center gap-1 md:flex" aria-label="Primary">
+          <nav
+            className="col-start-2 hidden items-center justify-center gap-1 md:flex"
+            aria-label="Primary"
+          >
             {links.map((l) => (
-              <a
-                key={l.href}
-                href={l.href}
-                className="rounded-full px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:bg-white/5 hover:text-white"
+              <Link
+                key={l.hash}
+                to="/"
+                hash={l.hash}
+                className="rounded-full px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:text-white"
               >
                 {t(l.key)}
-              </a>
+              </Link>
             ))}
           </nav>
-          <div className="hidden items-center gap-3 md:flex">
+
+          <div className="col-start-3 hidden items-center justify-end gap-3 md:flex">
             <LanguageSwitcher />
-            <a
-              href="#contact"
+            <Link
+              to="/"
+              hash="contact"
               className="rounded-full bg-brand-gradient px-4 py-2 text-sm font-semibold text-white shadow-glow transition-transform hover:scale-[1.03]"
             >
               {t("nav.cta")}
-            </a>
+            </Link>
           </div>
+
           <button
             type="button"
-            className="ml-auto inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/5 text-white md:hidden"
+            className="col-start-3 ml-auto inline-flex h-9 w-9 items-center justify-center justify-self-end rounded-full bg-white/5 text-white md:hidden"
             onClick={() => setOpen((o) => !o)}
             aria-label="Toggle menu"
             aria-expanded={open}
@@ -62,29 +75,31 @@ export function Nav() {
       </div>
 
       {open && (
-        <div className="mx-4 mt-2 md:hidden">
+        <div className="relative mx-4 mt-2 md:hidden">
           <div className="rounded-3xl border border-white/10 bg-background/80 p-4 backdrop-blur-xl">
             <nav className="flex flex-col" aria-label="Mobile">
               {links.map((l) => (
-                <a
-                  key={l.href}
-                  href={l.href}
+                <Link
+                  key={l.hash}
+                  to="/"
+                  hash={l.hash}
                   onClick={() => setOpen(false)}
-                  className="rounded-xl px-3 py-2.5 text-sm text-muted-foreground transition-colors hover:bg-white/5 hover:text-white"
+                  className="rounded-xl px-3 py-2.5 text-sm text-muted-foreground transition-colors hover:text-white"
                 >
                   {t(l.key)}
-                </a>
+                </Link>
               ))}
             </nav>
             <div className="mt-3 flex items-center justify-between gap-2 border-t border-white/10 pt-3">
               <LanguageSwitcher />
-              <a
-                href="#contact"
+              <Link
+                to="/"
+                hash="contact"
                 onClick={() => setOpen(false)}
                 className="rounded-full bg-brand-gradient px-4 py-2 text-sm font-semibold text-white shadow-glow"
               >
                 {t("nav.cta")}
-              </a>
+              </Link>
             </div>
           </div>
         </div>
