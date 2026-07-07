@@ -4,7 +4,8 @@ import { Mail, MapPin, Clock, MessageCircle, Send, Check } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { SectionHeader } from "./SectionHeader";
 
-const WHATSAPP = "https://wa.me/905555555555";
+const WHATSAPP = "https://wa.me/905344721108";
+const WHATSAPP_DISPLAY = "+90 534 472 11 08";
 const EMAIL = "hello@novaplus.studio";
 
 export function Contact() {
@@ -39,6 +40,7 @@ export function Contact() {
                 <span>
                   <span className="block text-xs font-semibold uppercase tracking-widest text-white/80">WhatsApp</span>
                   <span className="block font-display text-base font-bold">{t("contact.whatsapp")}</span>
+                  <span className="block text-sm font-medium text-white/90">{WHATSAPP_DISPLAY}</span>
                 </span>
               </a>
 

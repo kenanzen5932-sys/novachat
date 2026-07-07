@@ -9,7 +9,7 @@ import { PageShell } from "@/components/layout/PageShell";
 import { getAppById, isGalleryVideo, type GalleryItem } from "@/lib/catalog";
 import { useI18n } from "@/lib/i18n";
 
-const WHATSAPP = "https://wa.me/905555555555";
+const WHATSAPP = "https://wa.me/905344721108";
 
 export const Route = createFileRoute("/apps/$id")({
   component: AppDetailPage,

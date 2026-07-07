@@ -7,7 +7,7 @@ import { PageShell } from "@/components/layout/PageShell";
 import { getGameById } from "@/lib/catalog";
 import { useI18n } from "@/lib/i18n";
 
-const WHATSAPP = "https://wa.me/905555555555";
+const WHATSAPP = "https://wa.me/905344721108";
 
 export const Route = createFileRoute("/games/$id")({
   component: GameDetailPage,
